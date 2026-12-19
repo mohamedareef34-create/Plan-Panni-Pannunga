@@ -1,0 +1,43 @@
+{
+    "users": [],
+    "vendors": [
+        {
+            "id": "v1",
+            "name": "Pixel Photography",
+            "category": "Photography",
+            "price": 12000,
+            "description": "Professional event photography"
+        },
+        {
+            "id": "v2",
+            "name": "Royal Catering",
+            "category": "Catering",
+            "price": 18000,
+            "description": "Quality food for special events"
+        },
+        {
+            "id": "v3",
+            "name": "Dream Decoration",
+            "category": "Decoration",
+            "price": 9000,
+            "description": "Creative event decorations"
+        },
+        {
+            "id": "v4",
+            "name": "Glamour Makeup",
+            "category": "Makeup",
+            "price": 7000,
+            "description": "Professional makeup services"
+        },
+        {
+            "id": "v5",
+            "name": "DJ Beats",
+            "category": "DJ",
+            "price": 5000,
+            "description": "Music and entertainment"
+        }
+    ],
+    "events": [],
+    "bookings": [],
+    "tasks": []
+}

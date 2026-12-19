@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Panni Pannunga | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="member1.css">
+</head>
+<body>
+
+<header>
+
+    <div class="brand">
+
+        <img src="WhatsApp Image 2026-12-20 at 3.19.12 AM.jpeg"
+             alt="Plan Panni Pannunga Logo"
+             class="brand-logo">
+
+        <div class="brand-text">
+            <h2>Plan Panni</h2>
+            <h2>Pannunga<span></span></h2>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="vendors.html">Vendors</a>
+        <a href="planner.html">Event Planner</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <h1>Plan Your Perfect Event</h1>
+    <p>Find vendors, manage bookings and organize
+       your event within your budget.</p>
+    <a href="vendors.html" class="btn">Explore Vendors</a>
+</section>
+
+<main class="container">
+
+    <section class="panel">
+        <h2>Create Your Account</h2>
+
+        <form id="registerForm">
+            <input id="regName" placeholder="Full Name" required>
+            <input id="regEmail" type="email"
+                   placeholder="Email Address" required>
+            <input id="regPassword" type="password"
+                   placeholder="Password (minimum 6 characters)"
+                   minlength="6" required>
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="registerMessage"></p>
+    </section>
+
+    <section class="panel">
+        <h2>Customer Login</h2>
+
+        <form id="loginForm">
+            <input id="loginEmail" type="email"
+                   placeholder="Email Address" required>
+            <input id="loginPassword" type="password"
+                   placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginMessage"></p>
+        <button id="logoutBtn" class="secondary">
+            Logout
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>Customer Dashboard</h2>
+        <h3 id="welcome">Welcome to Plan Panni Pannunga !!!</h3>
+
+        <div class="grid">
+            <div class="card">
+                <h3>My Events</h3>
+                <h2 id="eventCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>My Bookings</h3>
+                <h2 id="bookingCount">0</h2>
+            </div>
+        </div>
+
+        <a href="vendors.html" class="btn">
+            Book a Vendor
+        </a>
+
+        <a href="planner.html" class="btn">
+            Manage My Event
+        </a>
+    </section>
+
+</main>
+
+<script src="member1.js"></script>
+</body>
+</html>
