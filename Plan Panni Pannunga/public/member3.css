@@ -1,0 +1,31 @@
+.budget-grid {
+    margin-top: 20px;
+}
+
+.budget-grid .card {
+    border-left: 4px solid #1769aa;
+}
+
+#remainingBudget {
+    color: #167847;
+}
+
+#expenseList li,
+#taskList li {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#taskList input {
+    width: auto;
+    margin-right: 10px;
+}
+
+#taskList label {
+    display: inline;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}

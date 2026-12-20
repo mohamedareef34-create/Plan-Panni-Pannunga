@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventLink | Event Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="member3.css">
+</head>
+<body>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Smart Event Planner</h1>
+        <p>Manage your events, budget and preparation tasks.</p>
+    </section>                                                                      <header>
+
+    <div class="brand">
+
+        <img src="WhatsApp Image 2026-12-20 at 3.02.29 PM.jpeg"
+             alt="Plan Panni Pannunga Logo"
+             class="brand-logo">
+
+        <div class="brand-text">
+            <h2>Plan Panni</h2>
+            <h2>Pannunga<span></span></h2>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="vendors.html">Vendors</a>
+        <a href="planner.html">Event Planner</a>
+    </nav>
+
+</header>
+
+    <!-- CREATE EVENT -->
+
+    <section class="panel">
+        <h2>Create Your Event</h2>
+
+        <form id="eventForm">
+
+            <input id="eventName"
+                   placeholder="Event Name" required>
+
+            <select id="eventType" required>
+                <option value="">Select Event Type</option>
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Engagement</option>
+                <option>Corporate Event</option>
+                <option>Other</option>
+            </select>
+
+            <input id="eventDate" type="date" required>
+
+            <input id="eventBudget" type="number"
+                   placeholder="Total Budget (₹)" min="1" required>
+
+            <button type="submit">Create Event</button>
+
+        </form>
+
+        <p id="eventMessage"></p>
+    </section>
+
+    <!-- BUDGET CALCULATOR -->
+
+    <section class="panel">
+
+        <h2>Smart Budget Calculator</h2>
+
+        <p>Current Event: <strong id="activeEvent">No event created</strong></p>
+
+        <form id="expenseForm">
+
+            <input id="expenseName"
+                   placeholder="Expense Name" required>
+
+            <input id="expenseAmount" type="number"
+                   placeholder="Expense Amount (₹)" min="1" required>
+
+            <button type="submit">Add Expense</button>
+
+        </form>
+
+        <div class="grid budget-grid">
+
+            <div class="card">
+                <h3>Total Budget</h3>
+                <h2 id="totalBudget">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Spent</h3>
+                <h2 id="totalSpent">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Remaining</h3>
+                <h2 id="remainingBudget">₹0</h2>
+            </div>
+
+        </div>
+
+        <h3>Expense Details</h3>
+        <ul id="expenseList"></ul>
+
+    </section>
+
+    <!-- CHECKLIST -->
+
+    <section class="panel">
+
+        <h2>Event Preparation Checklist</h2>
+
+        <form id="taskForm">
+            <input id="taskName"
+                   placeholder="Enter preparation task" required>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+    <!-- ADMIN DASHBOARD -->
+
+    <section class="panel">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Total Customers</h3>
+                <h2 id="adminUsers">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Vendors</h3>
+                <h2 id="adminVendors">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Events</h3>
+                <h2 id="adminEvents">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <h2 id="adminBookings">0</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="member3.js"></script>
+</body>
+</html>
