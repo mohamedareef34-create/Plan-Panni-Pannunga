@@ -1,0 +1,118 @@
+/* VENDOR SECTION */
+
+.vendor-section {
+    margin-top: 30px;
+}
+
+.vendor-section h2 {
+    color: #123b70;
+    margin-bottom: 10px;
+}
+
+
+/* VENDOR CARDS */
+
+.vendor-card {
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.vendor-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px #123b7020;
+}
+
+.vendor-card h3 {
+    color: #123b70;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.vendor-price {
+    color: #167847;
+    font-weight: bold;
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.vendor-category {
+    background: #e7f1ff;
+    color: #1769aa;
+    padding: 5px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 13px;
+}
+
+
+/* FILTER */
+
+#filterCategory {
+    max-width: 350px;
+}
+
+
+/* FORM */
+
+#vendorForm label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#vendorMessage {
+    color: #167847;
+    margin-top: 12px;
+}
+
+
+/* BOOKING MANAGEMENT */
+
+.booking-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+.booking-card h3 {
+    color: #123b70;
+}
+
+.status {
+    font-weight: bold;
+    color: #b7791f;
+}
+
+.approve-btn {
+    background: #16834a;
+}
+
+.approve-btn:hover {
+    background: #116337;
+}
+
+.reject-btn {
+    background: #dc3545;
+}
+
+.reject-btn:hover {
+    background: #a71d2a;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .vendor-card {
+        padding: 16px;
+    }
+
+    .vendor-card h3 {
+        font-size: 18px;
+    }
+
+}
