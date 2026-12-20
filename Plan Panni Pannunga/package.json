@@ -1,0 +1,11 @@
+
+{
+  "name": "plan-panni-pannunga",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Event Planning Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

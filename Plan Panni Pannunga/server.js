@@ -53,7 +53,7 @@ function getBody(req) {
 
             try {
                 resolve(body ? JSON.parse(body) : {});
-            } catch(error) {
+            } catch (error) {
                 reject(error);
             }
 
@@ -207,9 +207,17 @@ const server = http.createServer(async (req, res) => {
             const ext = path.extname(filePath);
 
             const types = {
-                ".html": "text/html",
-                ".css": "text/css",
-                ".js": "text/javascript"
+                ".html": "text/html; charset=utf-8",
+                ".css": "text/css; charset=utf-8",
+                ".js": "text/javascript; charset=utf-8",
+                ".json": "application/json",
+                ".jpeg": "image/jpeg",
+                ".jpg": "image/jpeg",
+                ".png": "image/png",
+                ".webp": "image/webp",
+                ".gif": "image/gif",
+                ".svg": "image/svg+xml",
+                ".ico": "image/x-icon"
             };
 
             res.writeHead(200, {
@@ -221,7 +229,7 @@ const server = http.createServer(async (req, res) => {
 
         });
 
-    } catch(error) {
+    } catch (error) {
 
         console.log(error);
 
@@ -236,10 +244,11 @@ const server = http.createServer(async (req, res) => {
 
 // START SERVER
 
-server.listen(PORT, () => {
+
+server.listen(PORT, "0.0.0.0", () => {
 
     console.log(
-        `EventLink running at http://localhost:${PORT}`
+        `Plan Panni Pannunga running on port ${PORT}`
     );
 
 });
